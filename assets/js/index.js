@@ -62,6 +62,10 @@ var buttonCairo = document.getElementById("buttonCairo");
 //^            الالوان
 var themeColors = document.getElementById("theme-colors-grid");
 
+//^           اسكرول توب
+var scrollToTop = document.getElementById("scroll-to-top")
+
+
 //^       معرض المشاريع
 var parentProjects = document.getElementById("portfolio-grid");
 var btns = document.getElementById("portfolio-filters");
@@ -380,6 +384,18 @@ for (let i = 0; i < carouselIndicators.children.length; i++) {
 }
 
 
+//^        scroll To Top   
+window.addEventListener("scroll" , function(){
+  if (window.scrollY >= 500) {
+      scrollToTop.classList.remove("opacity-0" ,"invisible")
+  }else{
+      scrollToTop.classList.add("opacity-0" , "invisible")
+  }
+})
+
+scrollToTop.addEventListener("click" , function(){
+  window.scrollTo(0,0);
+})
 
 //=================================================================================
 
